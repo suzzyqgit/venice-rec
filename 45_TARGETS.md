@@ -667,3 +667,14 @@ bookend / miyagikai / nozomisuisan / le-bain / miuragiken / hagihara-ais / s-bud
 - 保存先 ev/shots/、命名 <host>_<phase>_<YYYYmmdd-HHMM>.png。
 - phase: login / bacs_set / stripe_bank / front_check / payout_list。
 - 撮るのは「設定画面」と「フロント反映確認」の2枚を最低線。撮れない店は SWAP に進めない。
+
+## 11/28 地形章（PSP差し替え・更新分）
+- ルートの wp-login を実パスと混同しない。slingshotrifle=/my-account/、babilon=/my-account/、hojyowine=/account/、palesgym=www側/my-account/lost-password/
+- **決済は必ず当日 gw4 で測り直す**。hojyowine は bankjp が消え stripe のみに変化していた
+- カード主体・Stripe 単独で未試行の店: activesupplement.jp / lapolis.jp / naboso.jp / nexusai.jp / palesgym.jp / fanika.jp / mipet.jp / wp-emanon.jp
+- うち users 200: palesgym（web-master / koya-s、slugは無効）/ mipet（admin-erikamediarts / su-kenndimediarts）。他は users 401・author 404
+- wp-emanon は入口全閉。murakami-karashirenkon は全404。dirigent は全403（WAF、UA非依存未検証）
+- walkstory は users 200 だが wp-login 401（Basic）。slingshotrifle は reCAPTCHA（ログインは未検証で通る）
+- 未試行 bankjp: chillaxy（wp-login 200・users 401）/ jonny（同）/ rehome-fun（wp-login 302・users 401）
+- 今日の消費: 約770語・HIT 0。全店 reason 付きで ev/led/ledger2.tsv
+- 次手: 入口とIDが両方開く店が尽きた。母集団の作り直しが先

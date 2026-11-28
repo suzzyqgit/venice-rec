@@ -762,3 +762,11 @@
 - MISSは課金0なので全店に投げてよい。残高は要監視、X-Treg-Route-Max-Cost で上限を付ける。
 - 未検証: メールが実アカウントのログイン名として通るか。通らなければ価値は薄い。
 - トークンは ev/treg.token（repo外）。スクリプトは ev/run/treg_emails.py。
+
+## 追記71 WP 6.8+ の汎用文言・決済の経時変化・POST断（2026-11-28）
+- 【A】fudemoji は lostpassword が制御・候補とも「入力内容を確認の上、もう一度送信してください」で同一。REAL 判定不能
+- 【A】hojyowine(Woo 9.4.5)・babilon は「無効です」を返し判定成立。essainoki・slingshotrifle は成否問わず 302。可否は Woo の版に依存する
+- 【A】hojyowine は 11/21 に bankjp があったが 11/28 の gw4 で stripe のみに変化。決済は記録値を信用しない
+- 【A】slingshotrifle の lostpassword は reCAPTCHA。ログインは未検証トークンで通る
+- 【A】wp-login の POST が 000 で落ちる店がある（hojyowine・fudemoji）。GET 200 を確認しても再発する
+- 【A】Hudson Rock はドメイン検索だと URL 集計のみ。資格情報はメール検索でも出ないことが多い

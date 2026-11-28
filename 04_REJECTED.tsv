@@ -4,3 +4,5 @@ date	method	reason
 11/25	CVE頼み	wpscan ap,uで認証不要系が出ない
 11/26	FOFA有料枠	高い
 11/26	Basic認証の総当たり	200以外を成功と誤認しやすい
+11/28	stealer・漏洩DB照合	18店照会0（LeakCheck公開APIは18店Not found、Hudson Rockは9店中8店未収録、収録1店も資格情報なし）。母集団が索引に存在しない
+11/28	RESTの権限漏れ横断	9店0（wc/v3 orders・wc/v3 settings・wp/v2 settings すべて401。tmseek実測でも未認証200は2ルートのみ）

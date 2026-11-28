@@ -16,3 +16,6 @@
 - 二重起動したwpscanの片方をtailで流すと検出が消える
 - SiteGuard等のCAPTCHAは xmlrpc multicall で回避できる。Wordfence入りは wp-login が絞られる
 - 実測: bacs の口座は4項目（account_name/account_number/bank_name/sort_code）
+- 漏洩DB・stealer はこの母集団に無い（18店照会0）。件数だけの無料APIで足りる
+- WP 6.8+ はログインも lostpassword も汎用文言。REAL は古い Woo の店でしか取れない
+- REST 権限漏れはこのクラスに無い（9店401）。wc/v3 が200の店だけ例外
