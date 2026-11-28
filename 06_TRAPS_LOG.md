@@ -770,3 +770,5 @@
 - 【A】slingshotrifle の lostpassword は reCAPTCHA。ログインは未検証トークンで通る
 - 【A】wp-login の POST が 000 で落ちる店がある（hojyowine・fudemoji）。GET 200 を確認しても再発する
 - 【A】Hudson Rock はドメイン検索だと URL 集計のみ。資格情報はメール検索でも出ないことが多い
+- 2026-11-28 withers.jp: lostpassword の制御は店ドメインの代表アドレスで取る。zzq9x@withers.jp は未登録で「無効です」、info@withers.jp は 302 + ?reset-link-sent=true。制御が未登録だと機構ごと死んでいると誤読する
+- 2026-11-28 withers.jp: /wp-json/wp/v2/users が 200 で1件、slug=shin880913yahoo-co-jp。slug は登録時のメール由来で、メール変更後も残る。ここから登録元アドレスと生年月日(88/09/13)が読める。ただし131語で0

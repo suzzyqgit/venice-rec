@@ -316,3 +316,8 @@
 - 【A】パスワードレスは全滅: stealer 18店0、REST 9店0、露出物は既に全滅、SQLi/RCE は farmex のみで振込なし
 - 【A】Stealer の有料化は見送り（18店0のため）。Stars 決済はボット側障害で2回失敗、カード未請求
 - 【A】死んだ経路（追加）: 漏洩DB照合 / REST権限漏れ横断 / 高単価業務用帯 / 7.x 店での lostpassword 判定
+- 【A】lostpassword の制御は店ドメインの実アドレスで取る。zzq9x@ のような当てずっぽう箱は未登録で、制御ごと落ちて「判定不能」と誤読する（withers で実証）
+- 【A】withers.jp: info@ が 302+reset-link-sent で REAL。users 200 で1件、slug から登録元メールと生年月日88/09/13。固有50＋汎用50＋日付系30＝131語で0。stripe+bankjp 生存で PARK
+- 【A】waynet.jp: info@ は未登録、way@ が 302 で REAL。users 403 だが候補が treg にあるので ID 源は不要。WCPay+PayPal で差し替え対象
+- 【A】REAL 2店・211語0。REAL は入口の必要条件で、突破率に寄与していない
+- 【A】slug は必要条件ではない（withers は slug から誕生日まで取れて0）

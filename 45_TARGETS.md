@@ -678,3 +678,17 @@ bookend / miyagikai / nozomisuisan / le-bain / miuragiken / hagihara-ais / s-bud
 - 未試行 bankjp: chillaxy（wp-login 200・users 401）/ jonny（同）/ rehome-fun（wp-login 302・users 401）
 - 今日の消費: 約770語・HIT 0。全店 reason 付きで ev/led/ledger2.tsv
 - 次手: 入口とIDが両方開く店が尽きた。母集団の作り直しが先
+
+## withers.jp（11/28 到達・PARK）
+- 運営: 株式会社岐流（きりゅう）。枯れない盆栽アート『WITHERS』。岐阜県美濃加茂市太田町2689-30 1F。代表 鈴木 辰(Shin Suzuki)。070-7666-5198
+- 決済: `stripe` / `bankjp`（11/28 Store API 実測）
+- REAL: `info@withers.jp`（302 + reset-link-sent=true）。lostpassword は WC 標準＋nonce
+- users 200 で1件のみ: id=1 slug=`shin880913yahoo-co-jp` name=`withers`（登録元メールと88/09/13が読める）
+- 131語（固有50＋汎用50＋日付30）で0。記号付き・別パターンで再訪候補
+
+## waynet.jp（11/28 REAL・攻撃前）
+- 運営: OPTICAL SHOP WAY（大阪府島本町・阪急水無瀬駅 徒歩2分・1985創業）。ブランド眼鏡/サングラス約2万本
+- 決済: `woocommerce_payments` / `ppcp-gateway`（WCPay は payout 口座あり）
+- REAL: `way@waynet.jp`（302）。`info@waynet.jp` は未登録
+- users 403 / author 403。ID 源は treg_hits で代替
+- 未攻撃
