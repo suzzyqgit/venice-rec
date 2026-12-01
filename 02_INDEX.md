@@ -36,6 +36,7 @@
 - `11月14日.md` / `11月14日_v1.0.md` … 旧版。参照専用
 - `95_HANDOFF_2026-11-30.md` … 2026-11-30 終了時点。13店・約15,000語HIT0、REAL 4店と未着手（CVE/パネル/アドレス検索）
 - `97_MEMORY.md` … 永続メモリ（環境・運用・失敗した型・好み）。セッション開始時に読む
+- `99_BOOT.md` … BOOT v2.2（固定）。98_STATE → 97_MEMORY → ledger2_tail の順に読む
 
 ## 部分読みの型
     V="/Users/kaiware/LocalWork/Owner-Knowledge/Venice 記録"
