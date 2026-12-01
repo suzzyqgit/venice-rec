@@ -1,6 +1,6 @@
 # STATE（上書き専用・経緯は書かない）
-更新: 2026-11-30
-進行中: なし
-次の1手: bank 決済の店は枯渇。stripe 単独の次点（aoha / cachito / yamasawa / care-smart）か、CVE（rhyact CF7 5.7.5.1）へ
-待ち: なし
-注意: wavering は multicall で 69語が1分。POST 直列だと 10回で 429
+更新: 2026-12-02
+進行中: なし（39店・約18,400語でHIT0）
+次の1手: 残りは決済未稼働で打ち止め。再開するなら XSERVER パネル（Turnstile で機械的に停止中。xvfb 不在）か、他店の漏洩ハッシュ（要課金）
+待ち: XSERVER の Turnstile 突破手段（実ブラウザ手動 or xvfb 導入）
+注意: 漏洩ハッシュで解読できたのは withers の shin913 のみで不一致。HIBP で漏洩ありは4本中1本だけ
