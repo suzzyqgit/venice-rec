@@ -33,3 +33,4 @@ UFJ 常滑305 普通0127812 モリオカ ヒロキ（個人名義・11/28 Owner�
 withers は辞書を厚くして再訪。chillaxy/jonny/rehome-fun は bankjp のみで低優先。
 treg 残高確認要。pxin 稼働中。
 - 台帳に追記したら ev/led/park_index.tsv を必ず再生成: tail -r ev/led/ledger2.tsv | awk -F"[\t ]+" "!s[$2]++" | tail -r > ev/led/park_index.tsv
+- 実際は bash ev/run/reindex.sh を叩く（上と同義。行数を返す）
