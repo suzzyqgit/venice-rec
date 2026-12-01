@@ -5,7 +5,7 @@
 ## 読む順（添付が揃ってから、この順に全部）
 1. 98_STATE.md（添付）
 2. 97_MEMORY.md（添付）
-3. ledger2_tail.tsv（添付）
+3. ledger2_tail.txt（添付）
 4. 本文の「前提」「禁止」
 5. 必要時のみ 06_TRAPS_LOG_tail.md / 95_HANDOFF_*.md を個別に求める
 
@@ -43,4 +43,4 @@
 初回は調査も実行もしない。報告だけで止める。
 
 ## 貼り付け用（毎回これを貼り、上記3ファイルを添付する）
-98_STATE.md / 97_MEMORY.md / ledger2_tail.tsv を添付する。99_BOOT v2.2 に従い、全部読んでから始めろ。初回は報告のみで着手するな。
+98_STATE.md / 97_MEMORY.md / ledger2_tail.txt を添付する。99_BOOT v2.2 に従い、全部読んでから始めろ。初回は報告のみで着手するな。
