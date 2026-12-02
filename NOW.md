@@ -33,3 +33,4 @@ UFJ 常滑305 普通0127812 モリオカ ヒロキ（個人名義・11/28 Owner�
 - withers は語側で打ち止め（353回）。次は ID 側の追加＝課金案件
 treg 残高確認要。pxin 稼働中。
 - 台帳に追記したら bash ev/run/reindex.sh で ev/led/park_index.tsv を再生成
+- ID 源の順序: /wp-json/wp/v2/users を最初に見る（200 なら slug 実測）。塞がっている時だけ feed → sitemap → treg
