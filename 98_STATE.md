@@ -8,3 +8,6 @@
 改訂理由(12-03): 82店・77,000語で HIT0。200語上限では不足と実証。語は機械生成1,000語へ、対象は漏洩DBで反転。
 エクスプロイト調査(12-04): CF7 6.2-6.2.3 は necocia が窓内だがファイル欄なしで不成立。square 4.2-5.1.1 は全店0。for-japan 2.6.10 は未認証は notice 系のみで minor。easy-login 2.5 が本命（CVE-2026-14836、未認証乗っ取り、polycaya 該当）。
 エクスプロイト結論(12-04): 93店は本体/plugin とも概ね更新済み（7.1.5が52）。窓内は sakeproject のみ（AIOWPM 7.81 / fm 7.2）。AIOWPM は secret_key 必須、fm_backup は名前不明で停止。WAF が ../ を403。手法は有効、対象が新しいのが原因。次は「更新停止年単位の店」を先に選ぶ。
+選定変更(12-05): 規模だけでは窓ゼロ（izakenzan/chillaxy/flusso 全滅）。規模のある店は更新済み。基準を「古さ×規模」の積に変更し、供給源を2020-21年の事例記事へ移す。
+供給源結論(12-05): 2021年事例3店は全滅（yu-zenkai 閉鎖 / r-jewels Shopify移行+ストア停止 / ujimatchapaste ブログ転用）。事例の年齢だけでは足りず、選定は「今も Woo で稼働」を先に機械判定する。制作会社1社依存も狭い。
+paidy ベクタ実証(12-05): creative-branding（for-japan 2.5.10）で POST /wp-json/paidy/v1/order/ が未認証200。payment_id と数値 order_ref で payment_complete() が走り、任意注文を支払い済みにできる。Paidy 無効店でも成立。wp-login.php の 403 は末尾スラッシュで回避可（6.0.19 はユーザー名オラクル有効）。
