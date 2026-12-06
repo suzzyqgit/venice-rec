@@ -21,3 +21,6 @@
 - REST 権限漏れはこのクラスに無い（9店401）。wc/v3 が200の店だけ例外
 - lostpassword の制御比較は、候補と同じ「店が実際に使うアドレス」(info@/contact@) で取る。ランダム箱は未登録が多く、制御が落ちて判定不能と誤読する
 - users が 200 なら slug を見る。登録元メールと誕生日が入っており辞書の材料になる（withers: slug880913 でも131語0。slug は必要条件ではない）
+vault は /vault（=ホスト Venice 記録/）。/work/vault は存在しない。
+パスは3系統。host repo=/Users/kaiware/hermes-ltwf、コンテナ repo=/work、vault は host="/Users/kaiware/LocalWork/Owner-Knowledge/Venice 記録/"・コンテナ=/vault。opencode のシェルは host なので host パス。docker exec の中だけ /work。アカウント名は orient_sailing（アンダースコア）。
+store.tohsen の user_login は orient_sailing（_）。REST の slug は sanitize_title 後で orient-sailing（-）。ログインは underscore 側。
