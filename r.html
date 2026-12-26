@@ -1,0 +1,10 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><title>サンプル</title></head>
+<body><p>サンプルを開いています…</p>
+<script>
+var TARGET="https://docs.google.com/spreadsheets/d/1eVKIPbvqE4WOgtE8Q_UtCCupqkgBpl_5apzexz00fVw/edit?usp=sharing";
+var id=new URLSearchParams(location.search).get("id")||"unknown"; id=id.replace(/[^A-Za-z0-9_-]/g,"").slice(0,64)||"unknown";
+var done=false;
+function go(){if(!done){done=true;location.replace(TARGET);}}
+setTimeout(go,1200);
+fetch("https://counterapi.com/api/jimuraku-click-7f3a/view/"+encodeURIComponent(id),{keepalive:true}).then(go).catch(go);
+</script></body></html>
