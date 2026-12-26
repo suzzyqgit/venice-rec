@@ -6,5 +6,6 @@ var id=new URLSearchParams(location.search).get("id")||"unknown"; id=id.replace(
 var done=false;
 function go(){if(!done){done=true;location.replace(TARGET);}}
 setTimeout(go,1200);
-fetch("https://counterapi.com/api/jimuraku-click-7f3a/view/"+encodeURIComponent(id),{keepalive:true}).then(go).catch(go);
+var d=new Date().toISOString().slice(0,10);
+Promise.allSettled([fetch("https://abacus.jasoncameron.dev/hit/jimuraku-click-7f3a/"+encodeURIComponent(id),{keepalive:true}),fetch("https://abacus.jasoncameron.dev/hit/jimuraku-click-7f3a/"+encodeURIComponent(id+"-"+d),{keepalive:true})]).then(go);
 </script></body></html>
